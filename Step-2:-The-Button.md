@@ -12,23 +12,27 @@ It can be used in the final design to verify that the each button circuit has be
 
 
 int check(){
+
   	int push = 0;
 	while(push == 0){     //loop continuously until the button is pushed
         push = digitalRead(4);//check if button is pushed
     } 
   	return push;          //returns that the button has been pushed
+
 }
 
 
-void setup()
-{
+void setup(){
+
     Serial.begin(9600);
     pinMode(4, INPUT); //Used to detect if the button is pushed
 }
 
 void loop(){
-  if(check()== 1){  //check if the button has been pushed.
-    Serial.println("Pressed");
-  }
+
+    if(check()== 1){  //check if the button has been pushed.
+      Serial.println("Pressed");
+    }
+
 }
 
