@@ -9,23 +9,19 @@ The circuit just connects a PWM digital pin on the Arduino to the positive side 
 
 ### This is some test code that can be used to verify the circuit. It should make a long tone that slowly increases in pitch when the Arduino is powered up.
 
-void start(){
-
-    for(int i = 0; i <= 523; i++){//start with 0 Hz increase by 1s 
-      tone(3, i);		//send command to speaker to make sound
-      if(i == 523){ 
-          delay(500);		//hold the final note for .5 s
-      }else{
-          delay(5);             //increase frequency every .005 s
-      }
+    void start(){
+        for(int i = 0; i <= 523; i++){ //start with 0 Hz increase by 1s 
+            tone(3, i);                //send command to speaker to make sound
+            if(i == 523){ 
+                delay(500);            //hold the final note for .5 s
+            }else{
+                delay(5);              //increase frequency every .005 s
+            }
+        }
+        noTone(spkr);                  //silence the speaker
     }
-    noTone(spkr); 		//silence the speaker
 
-}
-
-void setup(){   
-
-    pinMode(3, OUTPUT);	//used to send a frequency to the buzzer  
-    start();		//run a test sound designed to denote startup
-
-}
+    void setup(){   
+        pinMode(3, OUTPUT); //used to send a frequency to the buzzer  
+        start();            //run a test sound designed to denote startup
+    }
