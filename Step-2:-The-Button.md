@@ -11,28 +11,22 @@ The circuit connects the 5 V supply from the Arduino to one side of the button, 
 It can be used in the final design to verify that the each button circuit has been wired correctly by simply changing the input pin number in the check() function. Since there is no physical indicator that the circuit is working correctly, the serial monitor is used to show functionality.
 
 
-int check(){
-
-  	int push = 0;
-	while(push == 0){     //loop continuously until the button is pushed
-        push = digitalRead(4);//check if button is pushed
-    } 
-  	return push;          //returns that the button has been pushed
-
-}
-
-
-void setup(){
-
-    Serial.begin(9600);
-    pinMode(4, INPUT); //Used to detect if the button is pushed
-}
-
-void loop(){
-
-    if(check()== 1){  //check if the button has been pushed.
-      Serial.println("Pressed");
+    int check(){
+        int push = 0;
+        while(push == 0){         //loop continuously until the button is pushed
+            push = digitalRead(4);//check if button is pushed
+        } 
+  	return push;              //returns that the button has been pushed
     }
 
-}
+    void setup(){
+        Serial.begin(9600);
+        pinMode(4, INPUT); //Used to detect if the button is pushed
+    }
+
+    void loop(){
+        if(check()== 1){  //check if the button has been pushed.
+            Serial.println("Pressed");
+        }
+    }
 
