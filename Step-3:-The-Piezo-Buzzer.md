@@ -1,5 +1,5 @@
 
-# The piezo buzzer
+# The Piezo Buzzer
 
 ### This is the basic circuit layout for the piezo buzzer circuit. 
 ![](https://user-images.githubusercontent.com/37945271/39669388-5d51234a-50b8-11e8-8505-bc99c17de7dd.png)
