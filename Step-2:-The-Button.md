@@ -4,7 +4,7 @@
 ![](https://user-images.githubusercontent.com/37945271/39669361-b48714d6-50b7-11e8-85ab-10992194f594.PNG)
 ![](https://user-images.githubusercontent.com/37945271/39669544-c62a2b24-50bc-11e8-992e-8c00e25b2d8a.PNG)
 
-The circuit connects the 5 V supply from the Arduino to one side of the button, and connects the other side of the button to a digital pin and to ground through a 10,000 Ohm resistor. The resistance value is high to protect against a high current. As there is no load in the circuit, the only thing that matters is that there is a voltage difference between the point where the digital pin is connected and ground. 
+The circuit connects the 5 V supply from the Arduino to one side of the button, and connects the other side of the button to a digital pin and to ground through a 10,000 Ohm resistor. The resistance value is high to protect against a high current. As there is no load in the circuit, the only thing that matters is that there is a voltage difference between the point where the digital pin is connected and ground. The digitalRead() function is used to detect if the button has been pushed. When power is connected by pressing the button, the function will return 1, otherwise it will return 0.
 
 ### This is some test code that can be used to verify that the button is wired correctly. 
 
