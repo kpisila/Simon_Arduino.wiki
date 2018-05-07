@@ -1,4 +1,4 @@
-# The readable button
+# The Readable Button
 
 ### This is the basic circuit layout for the readable button circuit:
 ![](https://user-images.githubusercontent.com/37945271/39669361-b48714d6-50b7-11e8-85ab-10992194f594.PNG)
