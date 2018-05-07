@@ -16,7 +16,7 @@ It can be used in the final design to verify that the each button circuit has be
         while(push == 0){         //loop continuously until the button is pushed
             push = digitalRead(4);//check if button is pushed
         } 
-  	return push;              //returns that the button has been pushed
+        return push;              //returns that the button has been pushed
     }
 
     void setup(){
