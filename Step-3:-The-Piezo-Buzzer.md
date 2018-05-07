@@ -25,3 +25,6 @@ The circuit just connects a PWM digital pin on the Arduino to the positive side 
         pinMode(3, OUTPUT); //used to send a frequency to the buzzer  
         start();            //run a test sound designed to denote startup
     }
+    
+    void loop(){
+    }
