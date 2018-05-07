@@ -10,21 +10,18 @@ This circuit is powered by the digital output pin on the Arduino and simply cons
 ### This is a test code that can be used to make sure the circuit is wired correctly. 
 It can be used in the final design by simply changing the pin number passed to the blink function to test each of the LED circuits.
 
-void blink(int a){
+    void blink(int a){
+        digitalWrite(a, HIGH);  //turn the LED on	
+  	    delay(1000);  	//Wait for 1 second
+        digitalWrite(a, LOW);   //turn the LED off
+    }
 
-	digitalWrite(a, HIGH);  //turn the LED on	
-  		delay(1000);  	//Wait for 1 second
-  	digitalWrite(a, LOW);   //turn the LED off
-}
+    void setup(){
+        pinMode(8, OUTPUT);//Used to blink the LED
+    }
 
-void setup(){
-
-    pinMode(8, OUTPUT);//Used to blink the LED
-}
-
-void loop(){ 
-
-    blink(8);   //Turn the LED on for 1 second
-    delay(1000);//Wait for 1 second
-}
+    void loop(){ 
+        blink(8);   //Turn the LED on for 1 second
+        delay(1000);//Wait for 1 second
+    }
 
