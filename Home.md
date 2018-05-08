@@ -1,1 +1,3 @@
-Welcome to the Simon_Arduino wiki!
+# The Functional Device
+
+![](https://photos.app.goo.gl/LNHFUMLBx6mCJ1xx6)
